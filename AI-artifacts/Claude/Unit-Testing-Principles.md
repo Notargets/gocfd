@@ -108,6 +108,9 @@ These three rules come first. Where a line below seems to disagree, they win.
   that runs a case is moved out of it.
 - **When**: On release of a major artifact, such as a new baseline. Not at a
   commit, a merge, a restore or the end of a task.
+- **One case for each major functionality**: Keep validation to the cases that
+  demonstrate a major functionality, about one each: for example one for shock
+  capturing and one for compressible Blasius skin friction.
 - **Scope**: Choose a few points that span the regime, each for a stated reason.
   About five cover Mach 0.01 to 10; a sweep in small increments does not
   validate more. State the run count and GPU time before running.
